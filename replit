@@ -1,0 +1,41 @@
+# Команда, которая запускает приложение в Replit.
+run = "python3 main.py"
+
+# Основной язык проекта и файл, с которого начинается запуск.
+language = "python3"
+entrypoint = "main.py"
+
+# Файлы и папки, которые Replit скрывает в рабочей области.
+hidden = ["venv", ".config", "**/__pycache__", "**/.mypy_cache", "**/*.pyc"]
+
+# Версия Python-модуля, используемая окружением Replit.
+modules = ["python-3.10"]
+
+# Настройки Nix-окружения, из которого Replit собирает зависимости.
+[nix]
+channel = "stable-22_11"
+packages = ["gdb"]
+
+# Переменные окружения проекта. Сейчас блок пустой.
+[env]
+
+# Настройка языка для встроенного запуска unit-тестов в Replit.
+[unitTest]
+language = "python3"
+
+# Файлы, которые Replit должен сохранить при импорте Python-проекта из GitHub.
+[gitHubImport]
+requiredFiles = [".replit", "replit.nix", ".config", "venv"]
+
+# Команда запуска приложения при деплое проекта.
+[deployment]
+run = ["sh", "-c", "python3 main.py"]
+
+# Проброс порта: локальный Flask-порт 5000 доступен снаружи как 80.
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+# Включает расширенный режим агента Replit.
+[agent]
+expertMode = true

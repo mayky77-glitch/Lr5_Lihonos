@@ -1,0 +1,89 @@
+/* Базовые размеры страницы и основной шрифт для всего интерфейса. */
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Увеличиваем межстрочный интервал, чтобы текст и ссылки легче читались. */
+p, a {
+  line-height: 1.5em;
+}
+
+/* Индикатор загрузки скрыт до запуска веб-камеры и модели. */
+#loading {
+  display: none;
+}
+
+/* Отступы вокруг блока настроек со слайдером уверенности. */
+#settings {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* Единый акцентный цвет для заголовка и ссылок. */
+h1, a {
+  color: #6706ce;
+}
+
+/* Внешний вид подписи к слайдеру. */
+label {
+  font-weight: 50px;
+}
+
+/* Убираем стандартное подчеркивание ссылок. */
+a {
+  text-decoration: none;
+}
+
+/* Центрируем основной контент страницы и ограничиваем его ширину. */
+main {
+  width: 40em;
+  margin: auto;
+  text-align: center;
+}
+
+/* Общий стиль кнопок-ссылок в нижнем блоке. */
+.styled-button {
+  color: #fff;
+  text-align: center;
+  background-color: #6706ce;
+  border: 1px solid #6706ce;
+  border-radius: 4px;
+  padding: 13px 20px;
+  line-height: 1.5em;
+  text-decoration: none;
+  display: block;
+  margin: 10px;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+/* Вариант кнопки с бирюзовым фоном для второй ссылки. */
+.styled-button-turqouise {
+  border: none;
+  color: black;
+  background-color: #00ffce;
+}
+
+/* Область, в которой располагается canvas с видеопотоком и рамками объектов. */
+.infer-widget {
+  width: 480px;
+  margin: auto;
+}
+
+/* Размещаем две кнопки-ссылки рядом друг с другом. */
+.links {
+  display: flex;
+  text-align: center;
+}
+
+/* Настраиваем ширину первого элемента в блоке ссылок. */
+.links:first-child {
+  flex: 0 50%;
+}
+
+/* Настраиваем ширину второго элемента в блоке ссылок. */
+.links:last-child {
+  flex: 1 50%;
+}
